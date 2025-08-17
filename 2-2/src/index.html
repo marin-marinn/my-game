@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>人間バトルゲーム</title>
+</head>
+<body>
+    <div class="game-container">
+        <div class="ui-panel">
+            <h1>👥 人間バトルゲーム 👥</h1>
+            
+            <!-- スキン選択 -->
+            <div class="skin-selection">
+                <h3>プレイヤー1のスキンを選んでね：</h3>
+                <div class="skin-buttons">
+                    <button id="p1-ninja" class="skin-btn">🥷 忍者</button>
+                    <button id="p1-knight" class="skin-btn">🛡️ 騎士</button>
+                    <button id="p1-wizard" class="skin-btn">🧙‍♂️ 魔法使い</button>
+                    <button id="p1-robot" class="skin-btn">🤖 ロボット</button>
+                    <button id="p1-pirate" class="skin-btn">🏴‍☠️ 海賊</button>
+                    <button id="p1-superhero" class="skin-btn">🦸‍♂️ ヒーロー</button>
+                    <button id="p1-vampire" class="skin-btn">🧛‍♂️ バンパイア</button>
+                    <button id="p1-zombie" class="skin-btn">🧟‍♂️ ゾンビ</button>
+                    <button id="p1-alien" class="skin-btn">👽 エイリアン</button>
+                    <button id="p1-fairy" class="skin-btn">🧚‍♀️ 妖精</button>
+                    <button id="p1-samurai" class="skin-btn">🗾 侍</button>
+                    <button id="p1-astronaut" class="skin-btn">👨‍🚀 宇宙飛行士</button>
+                    <button id="p1-detective" class="skin-btn">🕵️‍♂️ 探偵</button>
+                    <button id="p1-dragon" class="skin-btn">🐉 ドラゴン</button>
+                    <button id="p1-ghost" class="skin-btn">👻 おばけ</button>
+                </div>
+                
+                <h3>プレイヤー2のスキンを選んでね：</h3>
+                <div class="skin-buttons">
+                    <button id="p2-ninja" class="skin-btn">🥷 忍者</button>
+                    <button id="p2-knight" class="skin-btn">🛡️ 騎士</button>
+                    <button id="p2-wizard" class="skin-btn">🧙‍♂️ 魔法使い</button>
+                    <button id="p2-robot" class="skin-btn">🤖 ロボット</button>
+                    <button id="p2-pirate" class="skin-btn">🏴‍☠️ 海賊</button>
+                    <button id="p2-superhero" class="skin-btn">🦸‍♂️ ヒーロー</button>
+                    <button id="p2-vampire" class="skin-btn">🧛‍♂️ バンパイア</button>
+                    <button id="p2-zombie" class="skin-btn">🧟‍♂️ ゾンビ</button>
+                    <button id="p2-alien" class="skin-btn">👽 エイリアン</button>
+                    <button id="p2-fairy" class="skin-btn">🧚‍♀️ 妖精</button>
+                    <button id="p2-samurai" class="skin-btn">🗾 侍</button>
+                    <button id="p2-astronaut" class="skin-btn">👨‍🚀 宇宙飛行士</button>
+                    <button id="p2-detective" class="skin-btn">🕵️‍♂️ 探偵</button>
+                    <button id="p2-dragon" class="skin-btn">🐉 ドラゴン</button>
+                    <button id="p2-ghost" class="skin-btn">👻 おばけ</button>
+                </div>
+            </div>
+            
+            <div class="controls">
+                <div class="player-info">
+                    <h3>プレイヤー1 <span id="player1-skin">🥷</span></h3>
+                    <p>W A S D で移動 | スペース で攻撃</p>
+                    <div class="hp-bar">
+                        <div class="hp-fill" id="hp1"></div>
+                        <span id="hp-text1">100/100</span>
+                    </div>
+                </div>
+                <div class="player-info">
+                    <h3>プレイヤー2 <span id="player2-skin">🛡️</span></h3>
+                    <p>矢印キー で移動 | Enter で攻撃</p>
+                    <div class="hp-bar">
+                        <div class="hp-fill" id="hp2"></div>
+                        <span id="hp-text2">100/100</span>
+                    </div>
+                </div>
+            </div>
+            <div id="game-status"></div>
+        </div>
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+    </div>
+</body>
+</html>
